@@ -1,7 +1,7 @@
 a=6
 b=7
-print("a= ",a,"   b= ",b)
+print("Before Swap: \n a= ",a,"   b= ",b)
 swap=a
 a=b
 b=swap
-print("a= ",a,"   b= ",b)
+print("After Swap: \n a= ",a,"   b= ",b)
