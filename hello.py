@@ -1,5 +1,5 @@
-a=6
-b=7
+a=-68
+b=122
 print("Before Swap: \n a= ",a,"   b= ",b)
 swap=a
 a=b
